@@ -4,6 +4,10 @@
   "author": "Jacob Clevenger <jacobrclevenger@gmail.com>",
   "license": "MIT",
   "homepage": "https://github.com/wheatjs/vite-plugin-vue-type-imports",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wheatjs/vite-plugin-vue-type-imports.git"
+  },
   "bugs": "https://github.com/wheatjs/vite-plugin-vue-type-imports/issues",
   "keywords": [],
   "exports": {
